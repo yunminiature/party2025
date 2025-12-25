@@ -1,0 +1,116 @@
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 1400px;
+}
+
+.headers {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1fr);
+  gap: 8px;
+}
+
+.header {
+  background: #302033;
+  border: 5px solid #522f45;
+  border-top-color: #7f3b4e;
+  border-left-color: #7f3b4e;
+  border-bottom-color: #1a1520;
+  border-right-color: #1a1520;
+  padding: 1.2rem 0.8rem;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: normal;
+  text-transform: uppercase;
+  color: #cca047;
+  text-shadow: 2px 2px 0 #1a1520;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.8;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1fr);
+  gap: 8px;
+}
+
+.cell {
+  background: #302033;
+  border: 5px solid #522f45;
+  border-top-color: #7f3b4e;
+  border-left-color: #7f3b4e;
+  border-bottom-color: #1a1520;
+  border-right-color: #1a1520;
+  padding: 1.5rem;
+  text-align: center;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.5rem;
+  color: #ebe57f;
+  text-shadow: 
+    3px 3px 0 #cca047,
+    -1px -1px 0 #1a1520;
+  cursor: pointer;
+  transition: all 0.1s;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell:not(.answered):hover {
+  background: #522f45;
+}
+
+.cell:not(.answered):active {
+  border-top-color: #1a1520;
+  border-left-color: #1a1520;
+  border-bottom-color: #7f3b4e;
+  border-right-color: #7f3b4e;
+}
+
+.answered {
+  background: #1a1520;
+  border-color: #251a2a;
+  border-top-color: #302033;
+  border-left-color: #302033;
+  border-bottom-color: #0d0a10;
+  border-right-color: #0d0a10;
+  cursor: default;
+  color: transparent;
+  text-shadow: none;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .header {
+    font-size: 0.95rem;
+    padding: 1rem 0.5rem;
+    min-height: 90px;
+  }
+  
+  .cell {
+    font-size: 1.3rem;
+    padding: 1.2rem;
+    min-height: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    font-size: 0.75rem;
+    padding: 0.8rem 0.4rem;
+    min-height: 80px;
+    line-height: 1.6;
+  }
+  
+  .cell {
+    font-size: 1rem;
+    padding: 1rem;
+    min-height: 70px;
+  }
+}

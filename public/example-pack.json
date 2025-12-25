@@ -1,0 +1,281 @@
+{
+  "title": "Новогодняя викторина 2025",
+  "categories": [
+    {
+      "name": "Чёрный ящик",
+      "questions": [
+        {
+          "price": 100,
+          "type": "image",
+          "question": "/photo1.jpg",
+          "answerType": "image",
+          "answer": "/photo1answer.jpg",
+          "answerText": "Пиво",
+          "questionText": "Что у мальчиков в руках?"
+        },
+        {
+          "price": 200,
+          "type": "image",
+          "question": "/photo2.jpg",
+          "answerType": "image",
+          "answer": "/photo2answer.jpg",
+          "answerText": "Z",
+          "questionText": "Что показывает Кирилл?"
+        },
+        {
+          "price": 300,
+          "type": "image",
+          "question": "/photo3.jpg",
+          "answerType": "image",
+          "answer": "/photo3answer.jpg",
+          "answerText": "Коля",
+          "questionText": "Кто сидит в этой крутой тачке?"
+        },
+        {
+          "price": 400,
+          "type": "image",
+          "question": "/photo4.jpg",
+          "answerType": "image",
+          "answer": "/photo4answer.jpg",
+          "answerText": "Человек-паук",
+          "questionText": "Что в руках у Кирилла?"
+        },
+        {
+          "price": 500,
+          "type": "image",
+          "question": "/photo5.jpg",
+          "answerType": "image",
+          "answer": "/photo5answer.jpg",
+          "answerText": "Эдвард Каллен",
+          "questionText": "Кто на фото?"
+        }
+      ]
+    },
+    {
+      "name": "Музыка",
+      "questions": [
+        {
+          "price": 100,
+          "type": "text",
+          "question": "Кто исполняет песню \"Last Christmas\"?",
+          "answerType": "text",
+          "answer": "Wham!"
+        },
+        {
+          "price": 200,
+          "type": "text",
+          "question": "Сколько участников в группе BTS?",
+          "answerType": "text",
+          "answer": "7"
+        },
+        {
+          "price": 300,
+          "type": "text",
+          "question": "Какая песня стала гимном чемпионата мира по футболу 2010?",
+          "answerType": "text",
+          "answer": "Waka Waka (Shakira)"
+        },
+        {
+          "price": 400,
+          "type": "text",
+          "question": "Назовите настоящее имя рэпера Oxxxymiron",
+          "answerType": "text",
+          "answer": "Мирон Фёдоров"
+        },
+        {
+          "price": 500,
+          "type": "text",
+          "question": "Кто написал музыку к балету \"Щелкунчик\"?",
+          "answerType": "text",
+          "answer": "Пётр Ильич Чайковский"
+        }
+      ]
+    },
+    {
+      "name": "Технологии",
+      "questions": [
+        {
+          "price": 100,
+          "type": "text",
+          "question": "Как называется голосовой помощник от Apple?",
+          "answerType": "text",
+          "answer": "Siri"
+        },
+        {
+          "price": 200,
+          "type": "text",
+          "question": "В каком году был основан Google?",
+          "answerType": "text",
+          "answer": "1998"
+        },
+        {
+          "price": 300,
+          "type": "text",
+          "question": "Как называется язык программирования, созданный Гвидо ван Россумом?",
+          "answerType": "text",
+          "answer": "Python"
+        },
+        {
+          "price": 400,
+          "type": "text",
+          "question": "Какая компания разработала ChatGPT?",
+          "answerType": "text",
+          "answer": "OpenAI"
+        },
+        {
+          "price": 500,
+          "type": "text",
+          "question": "Назовите основателя SpaceX",
+          "answerType": "text",
+          "answer": "Илон Маск"
+        }
+      ]
+    },
+    {
+      "name": "Новый год",
+      "questions": [
+        {
+          "price": 100,
+          "type": "text",
+          "question": "Какое животное является символом 2025 года по восточному календарю?",
+          "answerType": "text",
+          "answer": "Змея"
+        },
+        {
+          "price": 200,
+          "type": "text",
+          "question": "В какой стране Новый год встречают первыми?",
+          "answerType": "text",
+          "answer": "Кирибати (остров Рождества)"
+        },
+        {
+          "price": 300,
+          "type": "text",
+          "question": "Как зовут внучку Деда Мороза?",
+          "answerType": "text",
+          "answer": "Снегурочка"
+        },
+        {
+          "price": 400,
+          "type": "text",
+          "question": "В каком году Новый год в России стали отмечать 1 января?",
+          "answerType": "text",
+          "answer": "1700 (указ Петра I)"
+        },
+        {
+          "price": 500,
+          "type": "text",
+          "question": "Как называется новогодний салат, придуманный шеф-поваром Люсьеном Оливье?",
+          "answerType": "text",
+          "answer": "Оливье (Салат Оливье)"
+        }
+      ]
+    },
+    {
+      "name": "Итоги года",
+      "questions": [
+        {
+          "price": 500,
+          "type": "hints",
+          "question": "Кто это?",
+          "hints": [
+            "Начал регулярно ходить в зал",
+            "Начал готовить",
+            "Уволился из Сбера"
+          ],
+          "answerType": "text",
+          "answer": "Дима"
+        },
+        {
+          "price": 500,
+          "type": "hints",
+          "question": "Кто это?",
+          "hints": [
+            "Не уволился",
+            "Начал регулярно ходить в зал",
+            "Научился играть в гольф",
+            "Повесил шторы",
+            "Его пенис сфоткали и кому-то отправили"
+          ],
+          "answerType": "text",
+          "answer": "Кирилл"
+        },
+        {
+          "price": 500,
+          "type": "hints",
+          "question": "Кто это?",
+          "hints": [
+            "Провёл отпуск с родителями",
+            "Чихнул в лицо ребёнку и ему (не ребёнку) ничего не было",
+            "Собрал комп",
+            "Дошёл до божества в доте (уже слил)",
+            "Стал москвичом в Омске"
+          ],
+          "answerType": "text",
+          "answer": "Коля"
+        },
+        {
+          "price": 500,
+          "type": "hints",
+          "question": "Кто это?",
+          "hints": [
+            "Побывал в Москве в командировке",
+            "Выбил страйк в боулинге",
+            "Попробовал падел",
+            "Купил велик",
+            "Стал запасным хозяином для своей кошки :("
+          ],
+          "answerType": "text",
+          "answer": "Арина"
+        },
+        {
+          "price": 500,
+          "type": "hints",
+          "question": "Кто это?",
+          "hints": [
+            "Научился правильно добавлять сливки в соус",
+            "Открыл для себя новое хобби, которое стало лучшим в жизни",
+            "Побывал в Питере",
+            "Поставил рекорд на Монзе 1:48:7",
+            "Женился"
+          ],
+          "answerType": "text",
+          "answer": "Ваня"
+        }
+      ]
+    },
+    {
+      "name": "Мемы",
+      "questions": [
+        {
+          "price": 100,
+          "type": "video",
+          "question": "/1-1.mp4",
+          "answerType": "video",
+          "answer": "/1-2.mp4"
+        },
+        {
+          "price": 200,
+          "type": "video",
+          "question": "/2-1.mp4",
+          "answerType": "video",
+          "answer": "/2-2.mp4"
+        },
+        {
+          "price": 300,
+          "type": "video",
+          "question": "/3-1.mp4",
+          "answerType": "video",
+          "answer": "/3-2.mp4"
+        },
+        {
+          "price": 400,
+          "type": "video",
+          "question": "/4-1.mp4",
+          "answerType": "video",
+          "answer": "/4-2.mp4"
+        }
+      ]
+    }
+  ]
+}
